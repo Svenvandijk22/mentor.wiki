@@ -1,32 +1,40 @@
+# Verslag mentordagen
 
 ## Woensdag 23/09
 
-ik had het team van hvna geholpen met het schets proces en het helpen maken van een site map verder had ik ook op 1 persoon feedback ingeschoten op zijn visite kaartje
+Tijdens deze mentordag heb ik het team van HvNA geholpen met het schetsproces. We hebben samen gekeken naar de eerste ideeën voor hun website en ik heb geholpen bij het maken van een sitemap om de structuur van de website duidelijker te maken.
 
-**Gegeven feedback**
+Daarnaast heb ik Justin feedback gegeven op zijn visitekaartje via GitHub Issues.
 
-https://github.com/justinverbon1234/introwebsite/issues/1 <br>
-https://github.com/justinverbon1234/introwebsite/issues/2
+### Gegeven feedback
 
-
+- [[Feedback issue #1](https://github.com/justinverbon1234/introwebsite/issues/1)](https://github.com/justinverbon1234/introwebsite/issues/1)
+- [[Feedback issue #2](https://github.com/justinverbon1234/introwebsite/issues/2)](https://github.com/justinverbon1234/introwebsite/issues/2)
 
 ## Woensdag 07/10
 
+Tijdens deze mentordag waren de studenten bezig met het afronden van hun projecten voor de wrap-up. Ik heb verschillende studenten geholpen met problemen in hun CSS.
+
+Zo heb ik Kennie geholpen met zijn navigatie. We hebben `clamp()` gebruikt om de afmetingen flexibel te maken, zodat de navigatie beter meeschaalt met verschillende schermgroottes.
+
+Daarnaast heb ik Rayhana geholpen met het opzetten van een responsive CSS Grid. We hebben gekeken hoe de gridindeling zich kan aanpassen aan verschillende schermbreedtes.
+
+### Voorbeelden uit de code van Rayhana
+
+- [[CSS Grid](https://github.com/rayhana7/the-client-website/blob/main/style.css#L144-L152)](https://github.com/rayhana7/the-client-website/blob/main/style.css#L144-L152)
+- [[Responsive CSS](https://github.com/rayhana7/the-client-website/blob/main/style.css#L604-L612)](https://github.com/rayhana7/the-client-website/blob/main/style.css#L604-L612)
+
+### Bronnen die ik heb doorgestuurd
+
+**CSS clamp()**
+
+![Uitleg over clamp()](https://github.com/user-attachments/assets/4b33b006-bd6f-45b4-8986-822db2aea9f5)
+
+**CSS Grid**
+
+![Uitleg over CSS Grid](https://github.com/user-attachments/assets/dc834115-1db6-4444-935f-c141840a8198)
 
 
-ik hier aan helpen bij de wrapup iedreen was hun project aan het afronden ik had kennie geholpen om zijn nav te fixen ddor middel van een clamp() wat meeschaalt. 
-
-Ook had ik Rayhana met het opzetten van een grid op haar site die responsive was **voorbeeld naar haar code:** https://github.com/rayhana7/the-client-website/blob/main/style.css#L144-L152
-
-
-
-### Bronnen die ik had doorgestuurd
-
-**clamp()**
-<img width="1109" height="655" alt="Schermopname (446)" src="https://github.com/user-attachments/assets/4b33b006-bd6f-45b4-8986-822db2aea9f5" />
-
-**css grid**
-<img width="1075" height="359" alt="Schermopname (447)" src="https://github.com/user-attachments/assets/dc834115-1db6-4444-935f-c141840a8198" />
 
 
 
