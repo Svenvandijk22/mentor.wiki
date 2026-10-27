@@ -16,7 +16,7 @@ https://github.com/justinverbon1234/introwebsite/issues/2
 
 ik hier aan helpen bij de wrapup iedreen was hun project aan het afronden ik had kennie geholpen om zijn nav te fixen ddor middel van een clamp() wat meeschaalt. 
 
-Ook had ik Rayhana met het opzetten van een grid op haar site die responsive was **voorbeeld naar haar code:**
+Ook had ik Rayhana met het opzetten van een grid op haar site die responsive was **voorbeeld naar haar code:** https://github.com/rayhana7/the-client-website/blob/main/style.css#L144-L152
 
 
 
