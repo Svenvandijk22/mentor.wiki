@@ -42,3 +42,10 @@ Daarnaast heb ik Rayhana geholpen met het opzetten van een responsive CSS Grid. 
 
 ## Woensdag 28/10
 
+
+
+
+# feedback
+
+
+<img width="3024" height="4032" alt="mentoor_feedback" src="https://github.com/user-attachments/assets/78d602c3-7b07-4196-97cd-68340ca2f30c" />
